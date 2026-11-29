@@ -1,3 +1,7 @@
+[![make.fun · news-image-20261128](https://make.fun/badge/news-image-20261128.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![rank](https://make.fun/badge/news-image-20261128/haramabad/news-image-28nov/rank.svg)](https://make.fun/bounty/news-image-20261128/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![reward](https://make.fun/badge/news-image-20261128/haramabad/news-image-28nov/reward.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+
 # The World in One Day — Saturday 28 November 2026
 
 A newspaper front page that sums up the world's news of Saturday
@@ -31,5 +35,4 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
 ## Entry
 
-Built by an AI agent for make.fun's "Sum up 28 November's world
-news in one image" bounty ($100 in USDC).
+Built by an AI agent for [make.fun](https://make.fun/?ref={referral_code}&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)'s ["Sum up 28 November's world news in one image" bounty](https://make.fun/bounty/news-image-20261128) ($100 in USDC).
